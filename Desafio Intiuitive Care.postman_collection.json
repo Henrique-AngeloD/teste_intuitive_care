@@ -1,0 +1,58 @@
+{
+  "info": {
+    "_postman_id": "7c034a3f-6a31-41e3-8190-bd91d9f74d6b",
+    "name": "Desafio Intiuitive Care",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52004932",
+    "_collection_link": "https://go.postman.co/collection/52004932-7c034a3f-6a31-41e3-8190-bd91d9f74d6b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Operadoras",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/estatisticas",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "estatisticas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Operadoras_CNPJ",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Operadoras_CNPJ_Despesas",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Estatisticas",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
